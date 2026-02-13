@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Jahana ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    font-family:'Segoe UI', sans-serif;
+    overflow:hidden;
+    color:white;
+    text-align:center;
+}
+
+/* Floating Hearts */
+
+.heart{
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:white;
+    transform:rotate(45deg);
+    animation:float 8s infinite;
+    opacity:0.6;
+}
+
+.heart:before,
+.heart:after{
+    content:'';
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:white;
+    border-radius:50%;
+}
+
+.heart:before{
+    top:-10px;
+}
+
+.heart:after{
+    left:-10px;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) rotate(45deg);
+    }
+    100%{
+        transform:translateY(-10vh) rotate(45deg);
+    }
+}
+
+/* Main Card */
+
+.card{
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.15);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.2);
+    animation:fadeIn 3s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1;}
+}
+
+h1{
+    font-size:3em;
+    margin-bottom:10px;
+}
+
+.days{
+    font-size:1.5em;
+    margin:20px 0;
+    font-weight:bold;
+}
+
+.message{
+    font-size:1.2em;
+    line-height:1.6;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    background:white;
+    color:#ff4f81;
+    font-size:1em;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Music -->
+<audio id="music" loop>
+    <!-- Replace this with your preferred romantic song link -->
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<div class="card">
+
+<h1>Jahana ❤️</h1>
+
+<div class="days">
+2204 Days Together… and Forever to Go
+</div>
+
+<div class="message">
+From the moment you walked into my life, everything changed.<br><br>
+
+These 2204 days are not just numbers —  
+they are memories, laughter, late-night talks, silent understanding, and a love that keeps growing stronger every single day.<br><br>
+
+You are my peace in chaos, my happiness in sadness,  
+and the most beautiful chapter of my life.<br><br>
+
+If I could choose again, in every lifetime…  
+I would still choose **you**.<br><br>
+
+Happy Valentine’s Day, my love.<br><br>
+
+Forever yours,<br>
+<b>Jinumoll</b>
+</div>
+
+<button onclick="playMusic()">Tap Here ❤️</button>
+
+</div>
+
+<script>
+
+/* Floating hearts generator */
+for(let i=0;i<25;i++){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(5+Math.random()*5)+"s";
+    document.body.appendChild(heart);
+}
+
+/* Music play (required for mobile browsers) */
+function playMusic(){
+    document.getElementById("music").play();
+}
+
+</script>
+
+</body>
+</html>
